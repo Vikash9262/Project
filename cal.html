@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+    <link rel="stylesheet" href="cal.css">
+</head>
+<center><h1><em>calculator</em></h1></center>
+<body> <div>
+    
+    <center id="border" ><br><br>
+        
+        <label for=""></label>
+        <input  type="text" id="display" readonly><br><br>
+         <div> <button class="buttonC" onclick="container = '';document.querySelector('#display').value = container;" >C</button>
+             <button class="button1" onclick="container = container +'1';document.querySelector('#display').value = container;" >1</button> 
+             <button class="button2" onclick="container = container +'2';document.querySelector('#display').value = container;" >2</button>
+             <button class="buttonpie" onclick="container = container +'3.14';document.querySelector('#display').value = container;" >π</button><br> <br>
+            </div>
+
+         <div><button class="buttonadd"  onclick="container = container +'+';document.querySelector('#display').value = container;" >+</button> 
+            <button class="button3" onclick="container = container +'3';document.querySelector('#display').value = container;" >3</button>
+             <button  class="button4"  onclick="container = container +'4';document.querySelector('#display').value = container;" >4</button>
+             <button  class="buttone"  onclick="container = container +'2.7182818';document.querySelector('#display').value = container;" >e</button><br><br>
+            </div>
+         <div><button class="buttonsub" onclick="container = container +'-';document.querySelector('#display').value = container;"  >-</button>
+             <button class="button5" onclick="container = container +'5';document.querySelector('#display').value = container;" >5</button>
+              <button  class="button6" onclick="container = container +'6';document.querySelector('#display').value = container;" >6</button>
+              <button class="buttonlog" onclick="container = container +'';document.querySelector('#display').value = container;" >log</button><br><br>
+            </div>
+         <div><button class="buttonmult" onclick="container = container +'*';document.querySelector('#display').value = container;" >*</button>
+             <button class="button7" onclick="container = container +'7';document.querySelector('#display').value = container;"  >7</button>
+              <button  class="button8"  onclick="container = container +'8';document.querySelector('#display').value = container;" >8</button>
+              <button  class="buttonsin"  onclick="container = container +'';document.querySelector('#display').value = container;" >sin</button><br><br>
+            </div>
+         <div><button class="buttondiv"  onclick="container = container +'/';document.querySelector('#display').value = container;" >/</button> 
+            <button class="button9" onclick="container = container +'9';document.querySelector('#display').value = container;" >9</button> 
+            <button  class="button0"  onclick="container = container +'0';document.querySelector('#display').value = container;" >0</button>
+            <button  class="buttoncos"  onclick="container = container +'';document.querySelector('#display').value = container;" >cos</button><br><br>
+        </div>
+         <div><button class="buttondot" onclick="container = container +'.';document.querySelector('#display').value = container;" >.</button> 
+            <button class="button00" onclick="container = container + '00';document.querySelector('#display').value = container;" >00</button>
+
+            <button  class="buttonequal" onclick="container = eval(container);document.querySelector('#display').value = container;" >=</button>
+            <button  class="buttontan"  onclick="container = container +'';document.querySelector('#display').value = container;" >tan</button><br><br></div>
+
+    </center>
+    </div>
+    
+</body>
+<script>
+    let container='';
+    document.querySelector('#display').value = container;
+
+</script>
+</html>

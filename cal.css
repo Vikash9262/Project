@@ -1,0 +1,248 @@
+#display{
+    align-items: right;
+    background-color: rgb(221, 248, 248);
+    height: 27px;
+    
+    border-radius: 5px;
+    
+}
+#border{
+    border: solid;
+    margin-left: 550px;
+    margin-right: 550px;
+    background-color: rgb(237, 227, 213);
+
+}
+.buttonC{
+    padding-left: 8px;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(159, 162, 162);
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.buttonadd{
+    padding-left: 8px;
+    height: 40px;
+    width:40px;
+    background-color: rgb(159, 162, 162);
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.buttonsub{
+    padding-left: 8px;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(159, 162, 162);
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.buttonmult{
+    padding-left: 8px;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(159, 162, 162);
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.buttondiv{
+    padding-left: 8px;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(159, 162, 162);
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.buttondot{
+    padding-left: 8px;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(159, 162, 162);
+    font-size: 20px;
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.button1{
+    padding-left: 8px;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(159, 162, 162);
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.button2{
+    padding-left: 8px;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(159, 162, 162);;
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+    
+}
+.button3{
+    padding-left: 8px;
+    font-size: 20px;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(159, 162, 162);
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.button4{
+    padding-left: 8px;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(159, 162, 162);
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.button5{
+    padding-left: 8px;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(159, 162, 162);
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.button6{
+    padding-left: 8px;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(159, 162, 162);
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.button7{
+    padding-left: 8px;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(159, 162, 162);
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.button8{
+    padding-left: 8px;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(159, 162, 162);
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.button9{
+    padding-left: 8px;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(159, 162, 162);
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.button0{
+    padding-left: 8px;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(159, 162, 162);
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.buttondot{
+    padding-left: 8px;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(159, 162, 162);
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.buttonequal{
+    padding-left: 8px;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(159, 162, 162);
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.button00{
+    padding-left: 8px;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(159, 162, 162);
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.buttonpie{
+    padding-left: 8px;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(159, 162, 162);
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.pie{
+    height: 25px;
+    width: 25px;
+}
+.buttone{
+    padding-left: 8px;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(159, 162, 162);
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.buttonlog{
+    padding-left: 8px;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(159, 162, 162);
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.buttonsin{
+    padding-left: 8px;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(159, 162, 162);
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.buttoncos{
+    padding-left: 8px;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(159, 162, 162);
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.buttontan{
+    padding-left: 8px;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(159, 162, 162);
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+
